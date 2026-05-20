@@ -103,3 +103,52 @@ masking_data['DI'] = (masking_data['before_danger'] - masking_data['after_danger
 #show the table
 masking_data[['player.name', 'type.name'] + cols + ['before_goal_distance', 'after_goal_distance', 'before_danger', 'after_danger', 'DI']].head()
 
+#---------------------------------
+#Heypothesis
+
+#Defensive action reduce attacking danger.
+#To investigate how much the attacking danger was reduced by defensive action.
+#This reveals the value of defense.
+
+#----------------------------------
+#Idea
+
+#First, Danger is caluculated using
+# - Goal distance
+# - Goal angle
+
+#Defensive Impact (DI) measures how much danger changed before and after a defensive action.
+
+#----------------------------------
+#Results
+
+#Blocks and clearances showed high DI values.
+#Elite defenders such as Varane and Ramos ranked highly.
+
+#----------------------------------
+#Consideration
+
+#Blocks and clearances showd high DI values → the ball goes further from the goal than tackle and duel.
+
+#----------------------------------
+#Limitations
+
+#This model uses only one-event transitions.
+#using only before event and after event
+
+#not including
+# - tracking data
+# - player positioning
+# - defensive shape
+
+#This model is still simply
+
+#-----------------------------------
+#Future Improvements
+
+# - use multiple future events
+# - apply machine learning models
+# - include tracking data
+
+#These improvements may create more realistic and valuable defensive evaluations.
+#Including these improvements is dfficult for me to use only StatsBomb open data and work alone.
