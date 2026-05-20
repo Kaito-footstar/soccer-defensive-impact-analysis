@@ -107,17 +107,22 @@ masking_data[['player.name', 'type.name'] + cols + ['before_goal_distance', 'aft
 #Heypothesis
 
 #Defensive action reduce attacking danger.
-#To investigate how much the attacking danger was reduced by defensive action.
+#This project investigates how much the attacking danger is reduced by defensive action.
 #This reveals the value of defense.
+
+#This project's goal is to measure defensive values.
 
 #----------------------------------
 #Idea
 
 #First, Danger is caluculated using
-# - Goal distance
-# - Goal angle
+# - distance to goal
+# - angle to goal
 
-#Defensive Impact (DI) measures how much danger changed before and after a defensive action.
+#Defensive Impact (DI) measures how much the danger changed before and after a defensive action.
+
+#Positive DI is danger decreased
+#Negative DI is danger increased
 
 #----------------------------------
 #Results
@@ -130,18 +135,34 @@ masking_data[['player.name', 'type.name'] + cols + ['before_goal_distance', 'aft
 
 #Blocks and clearances showd high DI values → the ball goes further from the goal than tackle and duel.
 
+#Pressure actions sometimes showed lower or negative DI
+#Because their effects may appear several events later.
+
+#----------------------------------
+#Key Findings
+
+#Pressure actions sometimes showed lower or negative DI
+#This suggests that pressure may not reduce danger immediately.
+
+#Instead, pressure may influence later events by
+# - limiting passing options
+# - forcing backward passes
+# - slowing attacking tempo
+
+#Some defensive actions have delayed effects that cannot be captured using only one-event transitions.
+
 #----------------------------------
 #Limitations
 
 #This model uses only one-event transitions.
-#using only before event and after event
+#It only compares before event and after event
 
-#not including
+#This model does not include
 # - tracking data
 # - player positioning
 # - defensive shape
 
-#This model is still simply
+#This model is still simple
 
 #-----------------------------------
 #Future Improvements
